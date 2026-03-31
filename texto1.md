@@ -5,3 +5,5 @@ diseñada por Linus TORVALD
 Es un sistema distribuido
 donde cada programador tiene una
 copia completa del repositorio
+
+ESTO ES UNA MODIFICACION DE TEXTO 1 PARA VERSION 3.
